@@ -1,6 +1,6 @@
- Gentoo-CI Dockerfile
+# Gentoo-CI Dockerfile
 
-[![Create and publish a Docker image for CI](https://github.com/xavierforestier/gentoo-ci/actions/workflows/publish-gentoo-ci-docker.yml/badge.svg)](https://github.com/xavierforestier/gentoo-ci/actions/workflows/publish-gentoo-ci-docker.yml)
+[![Docker image](https://github.com/xavierforestier/gentoo-ci/actions/workflows/publish-gentoo-ci-docker.yml/badge.svg)](https://github.com/xavierforestier/gentoo-ci/actions/workflows/publish-gentoo-ci-docker.yml)
 
 Based on https://github.com/antonfischl1980/icinga thanks
 
