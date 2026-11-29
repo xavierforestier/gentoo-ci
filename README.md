@@ -47,7 +47,7 @@ Found 9 matches
 * tar: Use this to make tarballs :) 
    * 1.35-r1 acl nls xattr -minimal -selinux -test -verify-sig
 * unzip: unzipper for pkzip-compressed files 
-   * 6.0_p31 bzip2 unicode -natspec
+   * 6.0_p31-r1 bzip2 unicode -natspec
 * xz-utils: Utils for managing LZMA compressed files 
    * 5.8.4 extra-filters nls -doc -pgo -static-libs -verify-sig
 * zstd: zstd fast compression library 
@@ -360,7 +360,7 @@ Found 32 matches
 * jinja2: A full-featured template engine for Python 
    * 3.1.6 -doc -test -verify-provenance
 * lxml: A Pythonic binding for the libxml2 and libxslt libraries 
-   * 6.1.3 threads -debug -doc -examples -test
+   * 6.2.0 threads -debug -doc -examples -test
 * markupsafe: Implements a XML/HTML/XHTML Markup safe string for Python 
    * 3.0.4 native-extensions -debug -test -verify-provenance
 * more-itertools: More routines for operating on iterables, beyond itertools 
@@ -370,7 +370,7 @@ Found 32 matches
 * pathspec: Utility library for gitignore style pattern matching of file paths 
    * 1.1.1 -verify-provenance
 * platformdirs: A small Python module for determining appropriate platform-specific dirs 
-   * 4.14.8 -test -verify-provenance
+   * 4.14.9 -test -verify-provenance
 * pluggy: Plugin and hook calling mechanisms for Python 
    * 1.7.0 -test -verify-provenance
 * pysocks: SOCKS client module 
