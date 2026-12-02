@@ -92,7 +92,7 @@ Found 6 matches
    * 20241231 
 ### app-misc: Various miscellaneous application packages which don't belong anywhere else
 * ca-certificates: Common CA Certificates PEM files 
-   * 20260816.3.131.1-r1 -cacert
+   * 20261123.3.134 -cacert
 * editor-wrapper: Wrapper scripts that will execute EDITOR or PAGER 
    * 4-r1 
 * jq: A lightweight and flexible command-line JSON processor 
@@ -236,7 +236,7 @@ Found 6 matches
 * libxslt: XSLT libraries and tools 
    * 1.1.45-r1 crypt -debug -debugger -examples -python -static-libs
 * libyaml: YAML 1.1 parser and emitter written in C 
-   * 0.2.5 -doc -static-libs -test
+   * 0.2.7 -doc -static-libs -test
 * mpc: A library for multiprecision complex arithmetic with exact rounding 
    * 1.4.1 -static-libs -verify-sig
 * mpdecimal: Correctly-rounded arbitrary precision decimal floating point arithmetic 
@@ -250,7 +250,7 @@ Found 6 matches
 * oniguruma: Regular expression library for different character encodings 
    * 6.9.10 -crnl-as-line-terminator -static-libs
 * openssl: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS) 
-   * 4.1.0 asm quic -fips -ktls -rfc3779 -sctp -static-libs -test -tls-compression -vanilla -verify-sig -weak-ssl-ciphers
+   * 4.1.1 asm quic -fips -ktls -rfc3779 -sctp -static-libs -test -tls-compression -vanilla -verify-sig -weak-ssl-ciphers
 * popt: Parse Options - Command line parser 
    * 1.19-r1 nls -static-libs
 * simdjson: SIMD accelerated C++ JSON library 
@@ -360,7 +360,7 @@ Found 32 matches
 * jinja2: A full-featured template engine for Python 
    * 3.1.6 -doc -test -verify-provenance
 * lxml: A Pythonic binding for the libxml2 and libxslt libraries 
-   * 6.2.0 threads -debug -doc -examples -test
+   * 6.2.1 threads -debug -doc -examples -test
 * markupsafe: Implements a XML/HTML/XHTML Markup safe string for Python 
    * 3.0.4 native-extensions -debug -test -verify-provenance
 * more-itertools: More routines for operating on iterables, beyond itertools 
@@ -404,7 +404,7 @@ Found 35 matches
 * pkgconf: pkg-config compatible replacement with no dependencies other than C99 
    * 3.0.11 native-symlinks
 * re2c: Tool for generating C-based recognizers from regular expressions 
-   * 3.1 -debug -test
+   * 4.6 -test
 Found 4 matches
 ### dev-vcs: Utilities focused on version control
 * git: Stupid content tracker: distributed VCS designed for speed and efficiency 
@@ -441,7 +441,7 @@ Found 2 matches
 * ngtcp2: Implementation of the IETF QUIC Protocol 
    * 1.26.0 openssl ssl -gnutls -verify-sig
 * nodejs: A JavaScript runtime built on Chrome's V8 JavaScript engine 
-   * 24.22.3-r2 icu inspector npm snapshot ssl system-icu system-ssl -corepack -debug -doc -lto -pax-kernel -test
+   * 24.23.0 icu inspector npm snapshot ssl system-icu system-ssl -corepack -debug -doc -lto -pax-kernel -test
 Found 10 matches
 ### net-mail: Various email-related utilities
 * mailbase: MTA layout package 
@@ -450,7 +450,7 @@ Found 10 matches
 * curl: A Client that groks URLs 
    * 8.23.0-r1 adns alt-svc ftp hsts http2 http3 httpsrr imap openssl pop3 psl quic smtp ssl tftp websockets -brotli -debug -ech -gnutls -gopher -idn -kerberos -ldap -mbedtls -rustls -sasl-scram -ssh -static-libs -telnet -test -verify-sig -zstd
 * dhcpcd: A fully featured, yet light weight RFC2131 compliant DHCP client 
-   * 10.5.2 embedded ipv6 udev -debug -privsep -verify-sig
+   * 10.5.3 embedded ipv6 udev -debug -privsep -verify-sig
 * iputils: Network monitoring tools including ping and ping6 
    * 20250605-r4 arping caps filecaps nls suid -clockdiff -doc -idn -test -tracepath -verify-sig
 * netifrc: Gentoo Network Interface Management Scripts 
@@ -508,7 +508,7 @@ Found 7 matches
 * net-tools: Standard Linux networking tools 
    * 2.10 arp hostname ipv6 nls -nis -plipconfig -selinux -slattach -static
 * openrc: OpenRC manages the services, startup and shutdown of a host 
-   * 0.64.1-r1 netifrc pam sysvinit unicode -audit -bash -debug -newnet -s6 -selinux -sysv-utils
+   * 0.64.4 netifrc pam sysvinit unicode -audit -bash -debug -newnet -s6 -selinux -sysv-utils
 * portage: The package management and distribution system for Gentoo 
    * 3.0.83-r1 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
 * sandbox: sandbox'd LD_PRELOAD hack 
@@ -581,7 +581,7 @@ Found 2 matches
 * ncurses: Console display library 
    * 6.5_p20251220 cxx tinfo -ada -debug -doc -gpm -minimal -profile -split-usr -stack-realign -static-libs -test -trace -verify-sig
 * pam: Linux-PAM (Pluggable Authentication Modules) 
-   * 1.7.3 nls -audit -berkdb -debug -elogind -examples -nis -selinux -systemd -verify-sig
+   * 1.7.4 nls -audit -berkdb -debug -elogind -examples -nis -selinux -systemd -verify-sig
 * readline: Another cute console display library 
    * 8.3_p6-r2 unicode -static-libs -utils -verify-sig
 * timezone-data: Timezone data (/usr/share/zoneinfo) and utilities (tzselect/zic/zdump) 
