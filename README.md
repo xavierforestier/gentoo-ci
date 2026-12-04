@@ -49,7 +49,7 @@ Found 9 matches
 * unzip: unzipper for pkzip-compressed files 
    * 6.0_p31-r1 bzip2 unicode -natspec
 * xz-utils: Utils for managing LZMA compressed files 
-   * 5.8.4 extra-filters nls -doc -pgo -static-libs -verify-sig
+   * 5.8.5 extra-filters nls -doc -pgo -static-libs -verify-sig
 * zstd: zstd fast compression library 
    * 1.6.0 lzma zlib -lz4 -static-libs -test -verify-sig
 Found 8 matches
@@ -254,7 +254,7 @@ Found 6 matches
 * popt: Parse Options - Command line parser 
    * 1.19-r1 nls -static-libs
 * simdjson: SIMD accelerated C++ JSON library 
-   * 5.3.0 all-impls -nan -test -tools -trailing-commas
+   * 5.4.0 all-impls -nan -test -tools -trailing-commas
 * xxhash: Extremely fast non-cryptographic hash algorithm 
    * 0.8.4 -static-libs
 Found 30 matches
@@ -348,7 +348,7 @@ Found 32 matches
 * hatchling: Modern, extensible Python build backend 
    * 1.33.0 -test
 * idna: Internationalized Domain Names in Applications (IDNA) 
-   * 3.20 -test -verify-provenance
+   * 3.21 -test -verify-provenance
 * installer: A library for installing Python wheels 
    * 1.1.0 -test -verify-provenance
 * jaraco-context: Context managers by jaraco 
@@ -394,7 +394,7 @@ Found 32 matches
 * wheel: A built-package format for Python 
    * 0.48.0 -test -verify-provenance
 * xmltodict: Makes working with XML feel like you are working with JSON 
-   * 1.0.4 -test -verify-provenance
+   * 1.0.5 -test -verify-provenance
 Found 35 matches
 ### dev-util: Various miscellaneous development utilities
 * debugedit: Create debuginfo and source file distributions 
@@ -456,7 +456,7 @@ Found 10 matches
 * netifrc: Gentoo Network Interface Management Scripts 
    * 0.7.14-r1 dhcp -systemd
 * openssh: Port of OpenBSD's free SSH release 
-   * 10.6_p2 pam seccomp ssl -audit -debug -kerberos -ldns -libedit -livecd -security-key -selinux -static -test -verify-sig
+   * 10.6_p2-r1 pam seccomp ssl -audit -debug -kerberos -ldns -libedit -livecd -security-key -selinux -static -test -verify-sig
 * rsync: File transfer program to keep remote files into sync 
    * 3.5.2-r1 acl iconv ssl xattr xxhash -examples -idn -lz4 -rrsync -stunnel -system-zlib -test -verify-sig -zstd
 * wget: Network utility to retrieve files from the WWW 
