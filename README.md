@@ -174,7 +174,7 @@ Found 8 matches
 Found 12 matches
 ### dev-cpp: Libraries and utilities relevant to the c++ programming language
 * ada: WHATWG-compliant and fast URL parser written in modern C++ 
-   * 4.0.0 
+   * 4.1.1 
 * simdutf: Unicode validation and transcoding at billions of characters per second 
    * 9.3.3 -doc -test
 Found 2 matches
@@ -216,7 +216,7 @@ Found 6 matches
 * libassuan: IPC library used by GnuPG and GPGME 
    * 3.0.0-r1 -verify-sig
 * libffi: Portable, high level programming interface to various calling conventions 
-   * 3.8.1 exec-static-trampoline -debug -pax-kernel -static-libs -test
+   * 3.8.3 exec-static-trampoline -debug -pax-kernel -static-libs -test
 * libgcrypt: General purpose crypto library based on the code used in GnuPG 
    * 1.12.4 asm getentropy -doc -static-libs -verify-sig
 * libgpg-error: Contains error handling functions used by GnuPG software 
@@ -394,7 +394,7 @@ Found 32 matches
 * wheel: A built-package format for Python 
    * 0.48.0 -test -verify-provenance
 * xmltodict: Makes working with XML feel like you are working with JSON 
-   * 1.0.5 -test -verify-provenance
+   * 1.0.6 -test -verify-provenance
 Found 35 matches
 ### dev-util: Various miscellaneous development utilities
 * debugedit: Create debuginfo and source file distributions 
