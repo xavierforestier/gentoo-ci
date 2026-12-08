@@ -212,17 +212,17 @@ Found 6 matches
 * jsoncpp: C++ JSON reader and writer 
    * 1.9.8 -doc -test
 * leancrypto: Lean cryptographic library usable for bare-metal environments 
-   * 1.8.0 asm -test -tools -verify-sig
+   * 1.9.1-r1 asm -test -tools -verify-sig
 * libassuan: IPC library used by GnuPG and GPGME 
    * 3.0.0-r1 -verify-sig
 * libffi: Portable, high level programming interface to various calling conventions 
    * 3.8.3 exec-static-trampoline -debug -pax-kernel -static-libs -test
 * libgcrypt: General purpose crypto library based on the code used in GnuPG 
-   * 1.12.4 asm getentropy -doc -static-libs -verify-sig
+   * 1.12.5 asm getentropy -doc -static-libs -verify-sig
 * libgpg-error: Contains error handling functions used by GnuPG software 
    * 1.61 nls -common-lisp -static-libs -test -verify-sig
 * libksba: X.509 and CMS (PKCS#7) library 
-   * 1.9.1 -static-libs -verify-sig
+   * 1.9.2 -static-libs -verify-sig
 * libpcre2: Perl-compatible regular expression library 
    * 10.49 bzip2 jit pcre16 pcre32 readline unicode zlib -libedit -static-libs -valgrind -verify-sig
 * libtasn1: ASN.1 library 
@@ -254,7 +254,7 @@ Found 6 matches
 * popt: Parse Options - Command line parser 
    * 1.19-r1 nls -static-libs
 * simdjson: SIMD accelerated C++ JSON library 
-   * 5.4.0 all-impls -nan -test -tools -trailing-commas
+   * 5.4.1 all-impls -nan -test -tools -trailing-commas
 * xxhash: Extremely fast non-cryptographic hash algorithm 
    * 0.8.4 -static-libs
 Found 30 matches
@@ -394,7 +394,7 @@ Found 32 matches
 * wheel: A built-package format for Python 
    * 0.48.0 -test -verify-provenance
 * xmltodict: Makes working with XML feel like you are working with JSON 
-   * 1.0.6 -test -verify-provenance
+   * 1.1.0 -test -verify-provenance
 Found 35 matches
 ### dev-util: Various miscellaneous development utilities
 * debugedit: Create debuginfo and source file distributions 
@@ -423,7 +423,7 @@ Found 2 matches
    * 1.8.13 -conntrack -netlink -nftables -pcap -static-libs -test -verify-sig
 ### net-libs: Libraries that are network-related
 * gnutls: Secure communications library implementing the SSL, TLS and DTLS protocols 
-   * 3.8.14 cxx idn nls openssl post-quantum tls-heartbeat zlib -brotli -dane -doc -examples -pkcs11 -sslv2 -sslv3 -static-libs -systemtap -test -test-full -tools -verify-sig -zstd
+   * 3.8.14 cxx idn nls openssl post-quantum tls-heartbeat zlib -brotli -dane -doc -examples -ktls -pkcs11 -sslv2 -sslv3 -static-libs -systemtap -test -test-full -tools -verify-sig -zstd
 * libmicrohttpd: Small C library to run an HTTP server as part of another application 
    * 1.0.5 epoll eventfd ssl thread-names -debug -static-libs -test -verify-sig
 * libmnl: Minimalistic netlink library 
@@ -433,7 +433,7 @@ Found 2 matches
 * libpsl: C library for the Public Suffix List 
    * 0.23.3 idn -icu -static-libs -test
 * libtirpc: Transport Independent RPC library (SunRPC replacement) 
-   * 1.3.7-r2 -kerberos -static-libs
+   * 1.3.8 -kerberos -static-libs
 * nghttp2: HTTP/2 C Library 
    * 1.71.0 -debug -hpack-tools -systemd -test -utils -verify-sig -xml
 * nghttp3: HTTP/3 library written in C 
@@ -510,7 +510,7 @@ Found 7 matches
 * openrc: OpenRC manages the services, startup and shutdown of a host 
    * 0.64.4 netifrc pam sysvinit unicode -audit -bash -debug -newnet -s6 -selinux -sysv-utils
 * portage: The package management and distribution system for Gentoo 
-   * 3.0.83-r1 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
+   * 3.0.83-r2 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
 * sandbox: sandbox'd LD_PRELOAD hack 
    * 2.51 nnp
 * sed: Super-useful stream editor 
