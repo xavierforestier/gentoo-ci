@@ -55,7 +55,7 @@ Found 9 matches
 Found 8 matches
 ### app-crypt: Cryptographic (encryption, decryption, steganography and signing) software
 * gnupg: The GNU Privacy Guard, a GPL OpenPGP implementation 
-   * 2.5.24-r2 alternatives bzip2 nls readline smartcard ssl tofu -doc -ldap -selinux -test -tools -tpm -usb -user-socket -verify-sig -wks-server
+   * 2.5.25 alternatives bzip2 nls readline smartcard ssl tofu -doc -ldap -selinux -test -tools -tpm -usb -user-socket -verify-sig -wks-server
 * gpgme: GnuPG Made Easy is a library for making GnuPG easier to use 
    * 2.3.1 -common-lisp -static-libs -test -verify-sig
 * libb2: C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp 
@@ -158,7 +158,7 @@ Found 8 matches
 * automake-wrapper: Wrapper for automake to manage multiple automake versions 
    * 20261107 
 * b2: A system for large project software construction, simple to use and powerful 
-   * 5.6.1 -examples
+   * 5.6.2 -examples
 * cmake: Cross platform Make 
    * 4.3.6 ncurses -dap -doc -gui -test -verify-sig
 * gtk-doc-am: Automake files from gtk-doc 
@@ -187,8 +187,8 @@ Found 2 matches
 * perl: Larry Wall's Practical Extraction and Report Language 
    * 5.44.0 gdbm -berkdb -doc -minimal
 * python: An interpreted, interactive, object-oriented programming language 
-   * 3.14.10_p1 ensurepip gdbm ncurses readline sqlite ssl -bluetooth -build -debug -examples -libedit -pgo -tail-call-interp -test -tk -valgrind -verify-sig
-   * 3.15.2_p1 ensurepip gdbm ncurses readline sqlite ssl -bluetooth -build -debug -examples -jit -libedit -pgo -tail-call-interp -test -tk -valgrind -verify-sig
+   * 3.14.11 ensurepip gdbm ncurses readline sqlite ssl -bluetooth -build -debug -examples -libedit -pgo -tail-call-interp -test -tk -valgrind -verify-sig
+   * 3.15.3 ensurepip gdbm ncurses readline sqlite ssl -bluetooth -build -debug -examples -libedit -pgo -tail-call-interp -test -tk -valgrind -verify-sig
 * python-exec: Python script wrapper 
    * 2.4.10 native-symlinks -test
 * python-exec-conf: Configuration file for dev-lang/python-exec 
@@ -336,7 +336,7 @@ Found 32 matches
 * editables: A Python library for creating 'editable wheels' 
    * 0.6 -test
 * ensurepip-pip: Shared pip wheel for ensurepip Python module 
-   * 26.3 test-rust -test
+   * 26.3.1 test-rust -test
 * flit-core: Simplified packaging of Python modules (core module) 
    * 4.2.0 -test -verify-provenance
 * gentoo-common: Common files shared by Python implementations in Gentoo 
@@ -370,7 +370,7 @@ Found 32 matches
 * pathspec: Utility library for gitignore style pattern matching of file paths 
    * 1.1.1 -verify-provenance
 * platformdirs: A small Python module for determining appropriate platform-specific dirs 
-   * 4.14.9 -test -verify-provenance
+   * 4.14.10 -test -verify-provenance
 * pluggy: Plugin and hook calling mechanisms for Python 
    * 1.7.0 -test -verify-provenance
 * pysocks: SOCKS client module 
@@ -394,7 +394,7 @@ Found 32 matches
 * wheel: A built-package format for Python 
    * 0.48.0 -test -verify-provenance
 * xmltodict: Makes working with XML feel like you are working with JSON 
-   * 1.1.0 -test -verify-provenance
+   * 1.1.1 -test -verify-provenance
 Found 35 matches
 ### dev-util: Various miscellaneous development utilities
 * debugedit: Create debuginfo and source file distributions 
@@ -441,14 +441,14 @@ Found 2 matches
 * ngtcp2: Implementation of the IETF QUIC Protocol 
    * 1.26.0 openssl ssl -gnutls -verify-sig
 * nodejs: A JavaScript runtime built on Chrome's V8 JavaScript engine 
-   * 24.23.0 icu inspector npm snapshot ssl system-icu system-ssl -corepack -debug -doc -lto -pax-kernel -test
+   * 24.24.0 icu inspector npm snapshot ssl system-icu system-ssl -corepack -debug -doc -lto -pax-kernel -test
 Found 10 matches
 ### net-mail: Various email-related utilities
 * mailbase: MTA layout package 
    * 1.8.1 pam
 ### net-misc: Various miscellaneous networking tools and utilities
 * curl: A Client that groks URLs 
-   * 8.23.0-r1 adns alt-svc ftp hsts http2 http3 httpsrr imap openssl pop3 psl quic smtp ssl tftp websockets -brotli -debug -ech -gnutls -gopher -idn -kerberos -ldap -mbedtls -rustls -sasl-scram -ssh -static-libs -telnet -test -verify-sig -zstd
+   * 8.24.0 adns alt-svc ftp hsts http2 http3 httpsrr imap openssl pop3 psl quic smtp ssl tftp websockets -brotli -debug -ech -gnutls -gopher -idn -kerberos -ldap -mbedtls -rustls -sasl-scram -ssh -static-libs -telnet -test -verify-sig -zstd
 * dhcpcd: A fully featured, yet light weight RFC2131 compliant DHCP client 
    * 10.5.3 embedded ipv6 udev -debug -privsep -verify-sig
 * iputils: Network monitoring tools including ping and ping6 
@@ -510,7 +510,7 @@ Found 7 matches
 * openrc: OpenRC manages the services, startup and shutdown of a host 
    * 0.64.4 netifrc pam sysvinit unicode -audit -bash -debug -newnet -s6 -selinux -sysv-utils
 * portage: The package management and distribution system for Gentoo 
-   * 3.0.83-r2 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
+   * 3.0.84 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
 * sandbox: sandbox'd LD_PRELOAD hack 
    * 2.51 nnp
 * sed: Super-useful stream editor 
@@ -571,7 +571,7 @@ Found 2 matches
 * gdbm: Standard GNU database libraries 
    * 1.26 berkdb nls readline -static-libs -test -verify-sig
 * glibc: GNU libc C library 
-   * 2.44-r4 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
+   * 2.44-r6 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
 * libcap: POSIX 1003.1e capabilities 
    * 2.78 pam -static-libs -tools
 * libseccomp: High level interface to Linux seccomp filter 
