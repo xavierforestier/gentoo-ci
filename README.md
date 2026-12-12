@@ -7,7 +7,7 @@ Based on https://github.com/antonfischl1980/icinga thanks
 ## Provided packages
 ### app-admin: Non-core applications which relate to system administration
 * eselect: Gentoo's multi-purpose configuration and management tool 
-   * 1.4.32 -doc -emacs -vim-syntax
+   * 1.4.32-r1 -doc -emacs -vim-syntax
 * metalog: Highly configurable replacement for syslogd/klogd 
    * 20260902 unicode zlib
 * perl-cleaner: User land tool for cleaning up old perl installs 
@@ -250,7 +250,7 @@ Found 6 matches
 * oniguruma: Regular expression library for different character encodings 
    * 6.9.10 -crnl-as-line-terminator -static-libs
 * openssl: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS) 
-   * 4.1.1 asm quic -fips -ktls -rfc3779 -sctp -static-libs -test -tls-compression -vanilla -verify-sig -weak-ssl-ciphers
+   * 4.1.1-r2 asm quic -fips -ktls -rfc3779 -sctp -static-libs -test -tls-compression -vanilla -verify-sig -weak-ssl-ciphers
 * popt: Parse Options - Command line parser 
    * 1.19-r1 nls -static-libs
 * simdjson: SIMD accelerated C++ JSON library 
@@ -326,7 +326,7 @@ Found 30 matches
 Found 32 matches
 ### dev-python: Packages whose primary purpose is to provide Python modules, extensions and bindings, as well as tools and utilities useful for development in the Python programming language
 * argcomplete: Bash tab completion for argparse 
-   * 3.8.0 -test -verify-provenance
+   * 3.9.1 -test -verify-provenance
 * certifi: A certifi hack to use system trust store on Linux/FreeBSD 
    * 3024.7.22 -test
 * charset-normalizer: The Real First Universal Charset Detector 
@@ -348,7 +348,7 @@ Found 32 matches
 * hatchling: Modern, extensible Python build backend 
    * 1.33.0 -test
 * idna: Internationalized Domain Names in Applications (IDNA) 
-   * 3.21 -test -verify-provenance
+   * 3.22 -test -verify-provenance
 * installer: A library for installing Python wheels 
    * 1.1.0 -test -verify-provenance
 * jaraco-context: Context managers by jaraco 
