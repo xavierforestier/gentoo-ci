@@ -510,7 +510,7 @@ Found 7 matches
 * openrc: OpenRC manages the services, startup and shutdown of a host 
    * 0.64.4 netifrc pam sysvinit unicode -audit -bash -debug -newnet -s6 -selinux -sysv-utils
 * portage: The package management and distribution system for Gentoo 
-   * 3.0.84 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
+   * 3.0.84-r1 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
 * sandbox: sandbox'd LD_PRELOAD hack 
    * 2.51 nnp
 * sed: Super-useful stream editor 
@@ -518,7 +518,7 @@ Found 7 matches
 * shadow: Utilities to deal with user accounts 
    * 4.20.4 acl nls pam -audit -selinux -skey -split-usr -su -systemd -test -verify-sig
 * systemd-utils: Utilities split out from systemd for OpenRC users 
-   * 262 acl kmod sysctl tmpfiles udev -boot -kernel-install -secureboot -selinux -split-usr -sysusers -test -ukify
+   * 262.2 acl kmod sysctl tmpfiles udev -boot -kernel-install -secureboot -selinux -split-usr -sysusers -test -ukify
 * sysvinit: /sbin/init - parent of all processes 
    * 3.18 nls -ibm -selinux -static -verify-sig
 * texinfo: The GNU info program and utilities 
