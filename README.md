@@ -160,7 +160,7 @@ Found 8 matches
 * b2: A system for large project software construction, simple to use and powerful 
    * 5.6.2 -examples
 * cmake: Cross platform Make 
-   * 4.3.6 ncurses -dap -doc -gui -test -verify-sig
+   * 4.5.1 ncurses -dap -doc -gui -test -verify-sig
 * gtk-doc-am: Automake files from gtk-doc 
    * 1.36.1 
 * libtool: A shared library tool for developers 
@@ -284,7 +284,7 @@ Found 30 matches
 * File-Slurper: A simple, sane and efficient module to slurp a file 
    * 0.14.0-r1 -examples -minimal -test
 * IO-Socket-SSL: Nearly transparent SSL encapsulation for IO::Socket::INET 
-   * 2.95.0 -examples -idn -test
+   * 2.99.0 -examples -idn -test
 * List-MoreUtils: Provide the missing functionality from List::Util 
    * 0.430.0 xs -test
 * List-MoreUtils-XS: Compiled List::MoreUtils functions 
@@ -376,7 +376,7 @@ Found 32 matches
 * pysocks: SOCKS client module 
    * 1.7.1-r2 
 * pyyaml: YAML parser and emitter for Python 
-   * 6.0.4 -debug -examples -test
+   * 6.0.5 -debug -examples -test
 * requests: HTTP library for human beings 
    * 2.34.2 test-rust -socks5 -test -verify-provenance
 * setuptools: Collection of extensions to Distutils 
@@ -516,7 +516,7 @@ Found 7 matches
 * sed: Super-useful stream editor 
    * 4.10-r1 acl nls xattr -selinux -static -test-full -verify-sig
 * shadow: Utilities to deal with user accounts 
-   * 4.20.4 acl nls pam -audit -selinux -skey -split-usr -su -systemd -test -verify-sig
+   * 4.20.5 acl nls pam -audit -selinux -skey -split-usr -su -systemd -test -verify-sig
 * systemd-utils: Utilities split out from systemd for OpenRC users 
    * 262.2 acl kmod sysctl tmpfiles udev -boot -kernel-install -secureboot -selinux -split-usr -sysusers -test -ukify
 * sysvinit: /sbin/init - parent of all processes 
@@ -546,7 +546,7 @@ Found 3 matches
 * flex: The Fast Lexical Analyzer 
    * 2.6.4-r6 nls -static -test
 * gcc: The GNU Compiler Collection 
-   * 16.2.1_p20260926 cet cxx default-stack-clash-protection default-znow fortran nls openmp pie sanitize ssp zstd -ada -algol68 -cobol -custom-cflags -d -debug -doc -fixed-point -go -graphite -hardened -ieee-long-double -jit -libgdiagnostics -libssp -lto -modula2 -multilib -objc -objc++ -objc-gc -pch -pgo -rust -systemtap -test -time64 -valgrind -vanilla -vtv
+   * 16.2.1_p20261212 cet cxx default-stack-clash-protection default-znow fortran nls openmp pie sanitize ssp zstd -ada -algol68 -cobol -custom-cflags -d -debug -doc -fixed-point -go -graphite -hardened -ieee-long-double -jit -libgdiagnostics -libssp -lto -modula2 -multilib -objc -objc++ -objc-gc -pch -pgo -rust -systemtap -test -time64 -valgrind -vanilla -vtv
 * gcc-config: Utility to manage compilers 
    * 2.12.2 cc-wrappers native-symlinks
 * gettext: GNU locale utilities 
@@ -571,7 +571,7 @@ Found 2 matches
 * gdbm: Standard GNU database libraries 
    * 1.26 berkdb nls readline -static-libs -test -verify-sig
 * glibc: GNU libc C library 
-   * 2.44-r6 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
+   * 2.44-r7 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
 * libcap: POSIX 1003.1e capabilities 
    * 2.78 pam -static-libs -tools
 * libseccomp: High level interface to Linux seccomp filter 
@@ -591,7 +591,7 @@ Found 2 matches
 Found 10 matches
 ### sys-process: Packages which query or manipulate processes. The 'cron' daemons are included in this
 * procps: Standard informational utilities and process-handling tools 
-   * 4.0.6 kill ncurses nls unicode -elogind -modern-top -selinux -skill -static-libs -systemd -test -verify-sig
+   * 4.0.8 kill ncurses nls unicode -elogind -modern-top -selinux -skill -static-libs -systemd -test -verify-sig
 * psmisc: A set of tools that use the proc filesystem 
    * 23.7 nls -X -apparmor -selinux -test -verify-sig
 Found 2 matches
