@@ -180,7 +180,7 @@ Found 12 matches
 Found 2 matches
 ### dev-db: Libraries and utilities for database related programming
 * sqlite: SQL database engine 
-   * 3.54.1 readline -debug -doc -icu -secure-delete -static-libs -tcl -test -test-full -tools
+   * 3.55.0 readline -debug -doc -icu -secure-delete -static-libs -tcl -test -test-full -tools
 ### dev-lang: Various programming language implementations and related tools
 * lua: A powerful light-weight programming language designed for extending applications 
    * 5.4.8 deprecated readline
@@ -370,7 +370,7 @@ Found 32 matches
 * pathspec: Utility library for gitignore style pattern matching of file paths 
    * 1.1.1 -verify-provenance
 * platformdirs: A small Python module for determining appropriate platform-specific dirs 
-   * 4.14.10 -test -verify-provenance
+   * 4.15.1 -test -verify-provenance
 * pluggy: Plugin and hook calling mechanisms for Python 
    * 1.7.0 -test -verify-provenance
 * pysocks: SOCKS client module 
@@ -388,7 +388,7 @@ Found 32 matches
 * trove-classifiers: Canonical source for classifiers on PyPI (pypi.org) 
    * 2026.9.21.13 -test -verify-provenance
 * urllib3: HTTP library with thread-safe connection pooling, file post, and more 
-   * 2.8.0 -brotli -http2 -test -verify-provenance -zstd
+   * 2.8.1 -brotli -http2 -test -verify-provenance -zstd
 * vcs-versioning: Core VCS versioning functionality from setuptools-scm 
    * 2.6.0 -test -verify-provenance
 * wheel: A built-package format for Python 
