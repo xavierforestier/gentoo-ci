@@ -65,14 +65,14 @@ Found 8 matches
 * pinentry: Simple passphrase entry dialogs which utilize the Assuan protocol 
    * 1.3.3 ncurses -X -caps -efl -emacs -gtk -keyring -qt6 -selinux -verify-sig -wayland
 * rhash: Console utility and library for computing and verifying file hash sums 
-   * 1.4.6-r1 nls ssl -debug -static-libs
+   * 1.4.7 nls ssl -debug -static-libs
 Found 6 matches
 ### app-doc: Various miscellaneous documentation collections
 * info-manual: Manual for the Info reader in GNU Emacs 
    * 31.1 
 ### app-editors: Text editors
 * nano: GNU GPL'd Pico clone with more functionality 
-   * 9.3 ncurses nls spell unicode -debug -justify -magic -minimal -verify-sig
+   * 9.4 ncurses nls spell unicode -debug -justify -magic -minimal -verify-sig
 ### app-eselect: Modules for the eselect configuration and administration tool
 * eselect-iptables: Manages the {,/usr}/sbin/iptables symlink 
    * 20220320 
@@ -160,7 +160,7 @@ Found 8 matches
 * b2: A system for large project software construction, simple to use and powerful 
    * 5.6.2 -examples
 * cmake: Cross platform Make 
-   * 4.5.1 ncurses -dap -doc -gui -test -verify-sig
+   * 4.5.2 ncurses -dap -doc -gui -test -verify-sig
 * gtk-doc-am: Automake files from gtk-doc 
    * 1.36.1 
 * libtool: A shared library tool for developers 
@@ -326,7 +326,7 @@ Found 30 matches
 Found 32 matches
 ### dev-python: Packages whose primary purpose is to provide Python modules, extensions and bindings, as well as tools and utilities useful for development in the Python programming language
 * argcomplete: Bash tab completion for argparse 
-   * 3.9.1 -test -verify-provenance
+   * 3.9.3 -test -verify-provenance
 * certifi: A certifi hack to use system trust store on Linux/FreeBSD 
    * 3024.7.22 -test
 * charset-normalizer: The Real First Universal Charset Detector 
@@ -370,7 +370,7 @@ Found 32 matches
 * pathspec: Utility library for gitignore style pattern matching of file paths 
    * 1.1.1 -verify-provenance
 * platformdirs: A small Python module for determining appropriate platform-specific dirs 
-   * 4.15.1 -test -verify-provenance
+   * 4.16.0 -test -verify-provenance
 * pluggy: Plugin and hook calling mechanisms for Python 
    * 1.7.0 -test -verify-provenance
 * pysocks: SOCKS client module 
