@@ -144,7 +144,7 @@ Found 3 matches
 * scdoc: Standalone tool for generating man pages with a simple syntax 
    * 1.11.5 
 * sgml-common: Base ISO character entities and utilities for SGML 
-   * 0.6.3-r7 
+   * 0.6.3-r8 
 Found 8 matches
 ### dev-build: "Build systems and related tools
 * autoconf: Used to create autoconfiguration files 
@@ -168,7 +168,7 @@ Found 8 matches
 * make: Standard tool to compile source trees 
    * 4.4.1-r102 nls -doc -guile -static -test -verify-sig
 * meson: Open source build system 
-   * 1.12.1 -test -test-full -verify-sig
+   * 1.13.0 -test -test-full -verify-sig
 * ninja: A small build system similar to make 
    * 1.13.2-r1 -doc -test
 Found 12 matches
@@ -176,7 +176,7 @@ Found 12 matches
 * ada: WHATWG-compliant and fast URL parser written in modern C++ 
    * 4.1.1 
 * simdutf: Unicode validation and transcoding at billions of characters per second 
-   * 9.3.3 -doc -test
+   * 9.6.0 -doc -test
 Found 2 matches
 ### dev-db: Libraries and utilities for database related programming
 * sqlite: SQL database engine 
@@ -224,7 +224,7 @@ Found 6 matches
 * libksba: X.509 and CMS (PKCS#7) library 
    * 1.9.2 -static-libs -verify-sig
 * libpcre2: Perl-compatible regular expression library 
-   * 10.49 bzip2 jit pcre16 pcre32 readline unicode zlib -libedit -static-libs -valgrind -verify-sig
+   * 10.50 bzip2 jit pcre16 pcre32 readline unicode zlib -libedit -static-libs -valgrind -verify-sig
 * libtasn1: ASN.1 library 
    * 4.21.0 -static-libs -verify-sig
 * libunistring: Library for manipulating Unicode and C strings according to Unicode standard 
@@ -298,7 +298,7 @@ Found 30 matches
 * Module-Build: Build and install Perl modules 
    * 0.423.400-r5 -test
 * Net-SSLeay: Perl extension for using OpenSSL 
-   * 1.960.0-r1 -examples -minimal -test
+   * 2.0.0 -examples -minimal -test
 * Params-Util: Utility functions to aid in parameter checking 
    * 1.102.0 -test
 * PerlIO-utf8_strict: Fast and correct UTF-8 IO 
@@ -408,7 +408,7 @@ Found 35 matches
 Found 4 matches
 ### dev-vcs: Utilities focused on version control
 * git: Stupid content tracker: distributed VCS designed for speed and efficiency 
-   * 2.56.1 curl gpg iconv nls pcre perl rust safe-directory webdav -cgi -cvs -debug -doc -highlight -keyring -perforce -selinux -subversion -test -tk -xinetd
+   * 2.98.0 curl gpg iconv nls pcre perl rust safe-directory webdav -cgi -cvs -debug -doc -highlight -keyring -perforce -selinux -subversion -test -tk -xinetd
 ### mail-mta: Mail transport agent packages
 * nullmailer: Simple relay-only local mail transport agent 
    * 2.2-r2 ssl -test
@@ -435,11 +435,11 @@ Found 2 matches
 * libtirpc: Transport Independent RPC library (SunRPC replacement) 
    * 1.3.8 -kerberos -static-libs
 * nghttp2: HTTP/2 C Library 
-   * 1.71.0 -debug -hpack-tools -systemd -test -utils -verify-sig -xml
+   * 1.72.0 -debug -hpack-tools -systemd -test -utils -verify-sig -xml
 * nghttp3: HTTP/3 library written in C 
-   * 1.19.0 -verify-sig
+   * 1.20.0 -verify-sig
 * ngtcp2: Implementation of the IETF QUIC Protocol 
-   * 1.26.0 openssl ssl -gnutls -verify-sig
+   * 1.27.0 openssl ssl -gnutls -verify-sig
 * nodejs: A JavaScript runtime built on Chrome's V8 JavaScript engine 
    * 24.24.0 icu inspector npm snapshot ssl system-icu system-ssl -corepack -debug -doc -lto -pax-kernel -test
 Found 10 matches
