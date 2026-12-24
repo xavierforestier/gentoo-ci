@@ -9,7 +9,7 @@ Based on https://github.com/antonfischl1980/icinga thanks
 * eselect: Gentoo's multi-purpose configuration and management tool 
    * 1.4.32-r1 -doc -emacs -vim-syntax
 * metalog: Highly configurable replacement for syslogd/klogd 
-   * 20260902 unicode zlib
+   * 20261222 unicode zlib
 * perl-cleaner: User land tool for cleaning up old perl installs 
    * 2.31-r3 -pkgcore
 * sudo: Allows users or groups to run commands as other users 
@@ -162,13 +162,13 @@ Found 8 matches
 * cmake: Cross platform Make 
    * 4.5.2 ncurses -dap -doc -gui -test -verify-sig
 * gtk-doc-am: Automake files from gtk-doc 
-   * 1.36.1 
+   * 1.37.1 
 * libtool: A shared library tool for developers 
    * 2.6.2 -vanilla -verify-sig
 * make: Standard tool to compile source trees 
    * 4.4.1-r102 nls -doc -guile -static -test -verify-sig
 * meson: Open source build system 
-   * 1.13.0 -test -test-full -verify-sig
+   * 1.13.1 -test -test-full -verify-sig
 * ninja: A small build system similar to make 
    * 1.13.2-r1 -doc -test
 Found 12 matches
