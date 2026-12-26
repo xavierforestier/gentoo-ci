@@ -110,7 +110,7 @@ Found 6 matches
 * elt-patches: Collection of patches for libtool.eclass 
    * 20250718 
 * gemato: Stand-alone Manifest generation & verification tool 
-   * 20.15 gpg -pretty-log -test -tools
+   * 20.16 gpg -pretty-log -test -tools
 * gentoolkit: Collection of administration scripts for Gentoo 
    * 0.8.2 -test
 * getuto: Standalone Gentoo gpg trust anchor generation tool for binpkgs 
