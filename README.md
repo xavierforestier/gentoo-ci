@@ -43,7 +43,7 @@ Found 9 matches
 * gzip: Standard GNU compressor 
    * 1.15 -pic -static -verify-sig
 * libarchive: Multi-format archive and compression library 
-   * 3.8.11 acl bzip2 e2fsprogs iconv lzma xattr zstd -blake2 -expat -lz4 -lzo -nettle -static-libs -test -verify-sig
+   * 3.8.12 acl bzip2 e2fsprogs iconv lzma xattr zstd -blake2 -expat -lz4 -lzo -nettle -static-libs -test -verify-sig
 * tar: Use this to make tarballs :) 
    * 1.35-r1 acl nls xattr -minimal -selinux -test -verify-sig
 * unzip: unzipper for pkzip-compressed files 
@@ -150,7 +150,7 @@ Found 8 matches
 * autoconf: Used to create autoconfiguration files 
    * 2.73-r2 -verify-sig
 * autoconf-archive: GNU Autoconf Macro Archive 
-   * 2024.10.16-r2 
+   * 2026.12.26 
 * autoconf-wrapper: Wrapper for autoconf to manage multiple autoconf versions 
    * 20260320 
 * automake: Used to generate Makefile.in from Makefile.am 
@@ -222,7 +222,7 @@ Found 6 matches
 * libgpg-error: Contains error handling functions used by GnuPG software 
    * 1.61 nls -common-lisp -static-libs -test -verify-sig
 * libksba: X.509 and CMS (PKCS#7) library 
-   * 1.9.2 -static-libs -verify-sig
+   * 1.9.3 -static-libs -verify-sig
 * libpcre2: Perl-compatible regular expression library 
    * 10.50 bzip2 jit pcre16 pcre32 readline unicode zlib -libedit -static-libs -valgrind -verify-sig
 * libtasn1: ASN.1 library 
@@ -456,9 +456,9 @@ Found 10 matches
 * netifrc: Gentoo Network Interface Management Scripts 
    * 0.7.14-r1 dhcp -systemd
 * openssh: Port of OpenBSD's free SSH release 
-   * 10.6_p2-r1 pam seccomp ssl -audit -debug -kerberos -ldns -libedit -livecd -security-key -selinux -static -test -verify-sig
+   * 10.7_p1 pam seccomp ssl -audit -debug -kerberos -ldns -libedit -livecd -security-key -selinux -static -test -verify-sig
 * rsync: File transfer program to keep remote files into sync 
-   * 3.5.2-r1 acl iconv ssl xattr xxhash -examples -idn -lz4 -rrsync -stunnel -system-zlib -test -verify-sig -zstd
+   * 3.5.3 acl iconv pam ssl xattr xxhash -examples -idn -lz4 -rrsync -stunnel -system-zlib -test -verify-sig -zstd
 * wget: Network utility to retrieve files from the WWW 
    * 1.25.0-r3 nls pcre psl ssl zlib -debug -gnutls -idn -libproxy -metalink -ntlm -static -test -uuid -verify-sig
 Found 7 matches
