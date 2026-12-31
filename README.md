@@ -112,7 +112,7 @@ Found 6 matches
 * gemato: Stand-alone Manifest generation & verification tool 
    * 20.16 gpg -pretty-log -test -tools
 * gentoolkit: Collection of administration scripts for Gentoo 
-   * 0.8.2 -test
+   * 0.8.3 -test
 * getuto: Standalone Gentoo gpg trust anchor generation tool for binpkgs 
    * 2.0 -test
 * portage-utils: Small and fast Portage helper tools written in C 
@@ -402,7 +402,7 @@ Found 35 matches
 * gperf: A perfect hash function generator 
    * 3.3 
 * pkgconf: pkg-config compatible replacement with no dependencies other than C99 
-   * 3.0.11 native-symlinks
+   * 3.0.12 native-symlinks
 * re2c: Tool for generating C-based recognizers from regular expressions 
    * 4.6 -test
 Found 4 matches
@@ -510,7 +510,7 @@ Found 7 matches
 * openrc: OpenRC manages the services, startup and shutdown of a host 
    * 0.64.4 netifrc pam sysvinit unicode -audit -bash -debug -newnet -s6 -selinux -sysv-utils
 * portage: The package management and distribution system for Gentoo 
-   * 3.0.84-r1 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
+   * 3.0.84-r2 ipc native-extensions rsync-verify xattr -apidoc -build -doc -gentoo-dev -selinux -test
 * sandbox: sandbox'd LD_PRELOAD hack 
    * 2.51 nnp
 * sed: Super-useful stream editor 
@@ -532,7 +532,7 @@ Found 29 matches
 * pam_xdg: PAM module that manages XDG Base Directories 
    * 0.8.5 
 * pambase: PAM base configuration files 
-   * 20260730 nullok passwdqc yescrypt -caps -debug -elogind -gnome-keyring -homed -minimal -mktemp -pam_krb5 -pam_ssh -pwhistory -pwquality -securetty -selinux -sha512 -sssd -systemd -turnstile
+   * 20260730-r1 nullok passwdqc yescrypt -caps -debug -elogind -gnome-keyring -homed -minimal -mktemp -pam_krb5 -pam_ssh -pwhistory -pwquality -securetty -selinux -sha512 -sssd -systemd -turnstile
 * passwdqc: Password strength checking library (and PAM module) 
    * 2.1.0-r1 -audit -verify-sig
 Found 3 matches
@@ -571,7 +571,7 @@ Found 2 matches
 * gdbm: Standard GNU database libraries 
    * 1.26 berkdb nls readline -static-libs -test -verify-sig
 * glibc: GNU libc C library 
-   * 2.44-r7 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
+   * 2.44-r8 cet multiarch ssp static-libs -audit -caps -clang -compile-locales -custom-cflags -doc -gd -hash-sysv-compat -headers-only -multilib -multilib-bootstrap -nscd -old-kernel -perl -profile -selinux -sframe -stack-realign -suid -systemd -systemtap -test -vanilla -verify-sig
 * libcap: POSIX 1003.1e capabilities 
    * 2.78 pam -static-libs -tools
 * libseccomp: High level interface to Linux seccomp filter 
